@@ -25,4 +25,4 @@ This project performs exploratory data analysis (EDA) on a clinical heart diseas
 - Seaborn
 
 ## Author
-Your Name
+Shaikh Raiyan
